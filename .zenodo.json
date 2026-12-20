@@ -1,0 +1,27 @@
+{
+  "title": "Replication Package: Bi-Temporal Shadow Settlement and Compliant Accessorial Creep: A Design-Science Architecture for Noisy Freight Accounts Payable",
+  "upload_type": "dataset",
+  "version": "1.0.0",
+  "publication_date": "2026-12-20",
+  "license": "apache-2.0",
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Kumar, Shashi Nath",
+      "orcid": "0009-0001-2864-4241"
+    }
+  ],
+  "description": "<p>Open-science replication package accompanying <em>Bi-Temporal Shadow Settlement and Compliant Accessorial Creep: A Design-Science Architecture for Noisy Freight Accounts Payable</em> (Design-Science pure-Python Hexagonal engine <code>fcdg-harness</code> v0.2.0).</p><p>Includes SHA-256-pinned public open-data anchors (<code>data/raw/</code> and appendix <code>data/finops/</code>), deterministic <code>270,000</code>-transaction calibration sweep and <code>1,200,000</code>-shipment held-out <code>20</code>-seed confirmatory ledgers, <code>38</code> tests, 300-DPI figures, SSRN Working Paper source/PDF, and one-command verifier (<code>python3 replication/verify.py</code>).</p>",
+  "keywords": [
+    "transportation finance",
+    "freight accounts payable",
+    "bi-temporal accounting",
+    "double-entry subledger",
+    "accessorial creep",
+    "anytime-valid e-detectors",
+    "empirical Bayes",
+    "hexagonal architecture",
+    "design science research",
+    "open science replication package"
+  ]
+}

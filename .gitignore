@@ -1,0 +1,30 @@
+# Byte-compiled / optimized files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Auditor local terminal execution logs (transparency without git clutter)
+*.stdout.log
+replication/logs/runs/
+replication/logs/*.stdout.log
+
+# Release bundles & results archive
+dist/
+replication/results/archive/
+
+# Ephemeral local synthetic runs & scratch
+artifacts/synth_run*/
+artifacts/sweeps/density_phase_transition/
+artifacts/sweeps/sparse_rollup/
+artifacts/sweeps/finops_cross_domain/
+artifacts/logs/
+replication/data/raw/
+scratch/
+*.parquet
+
+# Environment & OS files
+.DS_Store
+*Zone.Identifier
+.venv/
+venv/
+.env

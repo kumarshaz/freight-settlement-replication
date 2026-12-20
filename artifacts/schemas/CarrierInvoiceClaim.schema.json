@@ -1,0 +1,94 @@
+{
+  "$defs": {
+    "ChargeCode": {
+      "description": "Standardized US Truckload (FTL) freight billing charge codes.",
+      "enum": [
+        "LNH",
+        "FSC",
+        "DET",
+        "LMP",
+        "LFG"
+      ],
+      "title": "ChargeCode",
+      "type": "string"
+    },
+    "LineItem": {
+      "description": "Immutable freight invoice or shadow-invoice line item.",
+      "properties": {
+        "amount_usd": {
+          "title": "Amount Usd",
+          "type": "string"
+        },
+        "charge_code": {
+          "$ref": "#/$defs/ChargeCode"
+        },
+        "evidence_event_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Evidence Event Ids",
+          "type": "array"
+        },
+        "facility_id": {
+          "default": "",
+          "title": "Facility Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "charge_code",
+        "amount_usd"
+      ],
+      "title": "LineItem",
+      "type": "object"
+    }
+  },
+  "description": "Incoming EDI 210 / Carrier billing claim.",
+  "properties": {
+    "bol_number": {
+      "title": "Bol Number",
+      "type": "string"
+    },
+    "carrier_scac": {
+      "title": "Carrier Scac",
+      "type": "string"
+    },
+    "idempotency_key": {
+      "description": "Composite key to block duplicate EDI 210 / PDF submissions.",
+      "readOnly": true,
+      "title": "Idempotency Key",
+      "type": "string"
+    },
+    "invoice_number": {
+      "title": "Invoice Number",
+      "type": "string"
+    },
+    "line_items": {
+      "items": {
+        "$ref": "#/$defs/LineItem"
+      },
+      "title": "Line Items",
+      "type": "array"
+    },
+    "shipment_id": {
+      "title": "Shipment Id",
+      "type": "string"
+    },
+    "submitted_at_utc": {
+      "format": "date-time",
+      "title": "Submitted At Utc",
+      "type": "string"
+    }
+  },
+  "required": [
+    "invoice_number",
+    "shipment_id",
+    "carrier_scac",
+    "bol_number",
+    "submitted_at_utc",
+    "line_items",
+    "idempotency_key"
+  ],
+  "title": "CarrierInvoiceClaim",
+  "type": "object"
+}

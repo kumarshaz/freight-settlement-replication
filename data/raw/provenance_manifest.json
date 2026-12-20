@@ -1,0 +1,71 @@
+{
+  "anchors": {
+    "atri_dot_49cfr_benchmarks": {
+      "bytes": 2555,
+      "pinned_file": "empirical_detention_and_regulatory_benchmarks.json",
+      "sha256": "b5ca0259fd81ee166803430ddd33e62e8176d0e1b52a5e1fc146072c1abfb8a5",
+      "sources": [
+        "ATRI (2024) Costs and Consequences of Truck Driver Detention: A Comprehensive Analysis",
+        "U.S. DOT OIG Report CR-2018-019 (ST2018019, Jan 31, 2018)",
+        "49 CFR Parts 377.203, 377.205, and Part 378 (eCFR)"
+      ]
+    },
+    "bts_faf5_metadata": {
+      "bytes": 28768,
+      "pinned_file": "FAF5_metadata.xlsx",
+      "sha256": "f48e2cc5be9e305a5c4dabe1de6f15632d85744e1c318e172c8989bfd601c119",
+      "source_url": "https://faf.ornl.gov/faf5/data/FAF5_metadata.xlsx"
+    },
+    "bts_faf5_od": {
+      "bytes": 291911,
+      "extraction_filter": "trade_type=1 (Domestic), dms_mode=1 (Truck), dms_orig!=dms_dest, contiguous US states, 100 <= implied_miles <= 3200, stratified 500 top corridors per mileage band (100-250, 250-500, 500-1000, 1000-2000, 2000+) sorted by (-tmiles_2024, dms_orig, dms_dest, sctg2).",
+      "pinned_file": "bts_faf5_domestic_truck_od.csv",
+      "rows": 2500,
+      "sha256": "e704bbc32af43ea345fa56d9a017621944a72ec470803d17491e8464a40b7241",
+      "upstream_archive_bytes": 192428988,
+      "upstream_archive_sha256": "803036bb693a81fdf3e2c4a6d561feb71b102470c1602e9b35e3094e79485b71",
+      "upstream_archive_url": "https://faf.ornl.gov/faf5/Data/Download_Files/FAF5.7.1_2018-2024.zip",
+      "upstream_internal_csv": "FAF5.7.1_2018-2024.csv",
+      "upstream_internal_csv_sha256": "b77a6c64728c5dd8595e39ee7a57810f78827eb7d27241c4ced9b83cc10c1bbb",
+      "upstream_total_rows": 2494901
+    },
+    "eia_weekly_diesel": {
+      "bytes": 767488,
+      "padd_series_included": [
+        "US_AVG",
+        "PADD_1",
+        "PADD_1A",
+        "PADD_1B",
+        "PADD_1C",
+        "PADD_2",
+        "PADD_3",
+        "PADD_4",
+        "PADD_5"
+      ],
+      "pinned_file": "eia_psw18vwall.xls",
+      "rows": 1705,
+      "sha256": "ff2fd9a59e0e2f6d983f858c7591a2bff28bfc299d9fce02f000b44901cf9e2a",
+      "sheet": "Data 1",
+      "source_url": "https://www.eia.gov/petroleum/gasdiesel/xls/psw18vwall.xls",
+      "weeks_in_2025_h1": 26
+    },
+    "fmcsa_census": {
+      "bytes": 373144,
+      "carriers_ge_10_power_units": 1447,
+      "pinned_file": "fmcsa_census_active_truckload.csv",
+      "rows": 2500,
+      "scac_disclosure": "Public FMCSA MCMIS Company Census provides authentic USDOT numbers, legal names, states, and fleet sizes, whereas proprietary NMFTA SCAC codes require a paid registry license. The anchor loader deterministically derives collision-free 4-character SCAC handles paired with each carrier's verified FMCSA USDOT number.",
+      "sha256": "62a59ade1b5d8ab1393c04a059392a6f72bcc3af47cc8086122f3bcb43636794",
+      "source_url": "https://data.transportation.gov/resource/az4n-8mr2.csv?$select=dot_number,legal_name,dba_name,status_code,carrier_operation,classdef,phy_city,phy_state,phy_zip,power_units,truck_units,fleetsize,total_drivers,docket1prefix,docket1,crgo_genfreight,mcs150_date&$where=status_code='A' AND carrier_operation='A' AND crgo_genfreight='X' AND phy_country='US' AND power_units IS NOT NULL AND power_units != '0' AND classdef like '%AUTHORIZED FOR HIRE%'&$order=dot_number ASC&$limit=2500"
+    }
+  },
+  "file_sha256_map": {
+    "FAF5_metadata.xlsx": "f48e2cc5be9e305a5c4dabe1de6f15632d85744e1c318e172c8989bfd601c119",
+    "bts_faf5_domestic_truck_od.csv": "e704bbc32af43ea345fa56d9a017621944a72ec470803d17491e8464a40b7241",
+    "eia_psw18vwall.xls": "ff2fd9a59e0e2f6d983f858c7591a2bff28bfc299d9fce02f000b44901cf9e2a",
+    "empirical_detention_and_regulatory_benchmarks.json": "b5ca0259fd81ee166803430ddd33e62e8176d0e1b52a5e1fc146072c1abfb8a5",
+    "fmcsa_census_active_truckload.csv": "62a59ade1b5d8ab1393c04a059392a6f72bcc3af47cc8086122f3bcb43636794"
+  },
+  "pinned_at_utc": "2026-11-23T00:32:45.287169+00:00",
+  "schema_version": "1.1"
+}

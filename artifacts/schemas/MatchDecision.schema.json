@@ -1,0 +1,99 @@
+{
+  "$defs": {
+    "FaultClass": {
+      "description": "Calibrated fault taxonomy injected by the benchmark generator.",
+      "enum": [
+        "NONE",
+        "CLASS_A",
+        "CLASS_B",
+        "CLASS_C",
+        "CLASS_D_DUP",
+        "CLASS_D_OOO"
+      ],
+      "title": "FaultClass",
+      "type": "string"
+    },
+    "MatchStatus": {
+      "description": "Plane 1 synchronous 4-way settlement disposition states.",
+      "enum": [
+        "AUTO_APPROVED",
+        "SHORT_PAY_PENDING",
+        "DUPLICATE_REJECTED",
+        "DISPUTE_HOLD"
+      ],
+      "title": "MatchStatus",
+      "type": "string"
+    }
+  },
+  "description": "Plane 1 deterministic 4-way match decision for a single carrier claim.",
+  "properties": {
+    "approved_amount_usd": {
+      "title": "Approved Amount Usd",
+      "type": "string"
+    },
+    "claimed_amount_usd": {
+      "title": "Claimed Amount Usd",
+      "type": "string"
+    },
+    "decided_at_utc": {
+      "format": "date-time",
+      "title": "Decided At Utc",
+      "type": "string"
+    },
+    "detected_fault_classes": {
+      "items": {
+        "$ref": "#/$defs/FaultClass"
+      },
+      "title": "Detected Fault Classes",
+      "type": "array"
+    },
+    "disputed_amount_usd": {
+      "title": "Disputed Amount Usd",
+      "type": "string"
+    },
+    "expected_amount_usd": {
+      "title": "Expected Amount Usd",
+      "type": "string"
+    },
+    "idempotency_key": {
+      "title": "Idempotency Key",
+      "type": "string"
+    },
+    "invoice_number": {
+      "title": "Invoice Number",
+      "type": "string"
+    },
+    "prior_vouchered_credit_usd": {
+      "default": "0.00",
+      "title": "Prior Vouchered Credit Usd",
+      "type": "string"
+    },
+    "reason_codes": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Reason Codes",
+      "type": "array"
+    },
+    "shipment_id": {
+      "title": "Shipment Id",
+      "type": "string"
+    },
+    "status": {
+      "$ref": "#/$defs/MatchStatus"
+    }
+  },
+  "required": [
+    "invoice_number",
+    "shipment_id",
+    "idempotency_key",
+    "status",
+    "approved_amount_usd",
+    "disputed_amount_usd",
+    "expected_amount_usd",
+    "claimed_amount_usd",
+    "decided_at_utc"
+  ],
+  "title": "MatchDecision",
+  "type": "object"
+}

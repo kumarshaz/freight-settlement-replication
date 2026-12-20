@@ -1,0 +1,76 @@
+{
+  "$defs": {
+    "EvidenceEventType": {
+      "description": "Canonical cyber-physical execution milestones for an FTL shipment.",
+      "enum": [
+        "TENDER_ACCEPTED",
+        "GEOFENCE_IN",
+        "DOCK_IN",
+        "DOCK_OUT",
+        "GEOFENCE_OUT",
+        "POD_SIGNED"
+      ],
+      "title": "EvidenceEventType",
+      "type": "string"
+    }
+  },
+  "description": "Append-only cyber-physical telemetry event.",
+  "properties": {
+    "carrier_scac": {
+      "title": "Carrier Scac",
+      "type": "string"
+    },
+    "event_id": {
+      "title": "Event Id",
+      "type": "string"
+    },
+    "event_timestamp_utc": {
+      "format": "date-time",
+      "title": "Event Timestamp Utc",
+      "type": "string"
+    },
+    "event_type": {
+      "$ref": "#/$defs/EvidenceEventType"
+    },
+    "facility_id": {
+      "title": "Facility Id",
+      "type": "string"
+    },
+    "ingested_timestamp_utc": {
+      "format": "date-time",
+      "title": "Ingested Timestamp Utc",
+      "type": "string"
+    },
+    "payload_hash": {
+      "title": "Payload Hash",
+      "type": "string"
+    },
+    "shipment_id": {
+      "title": "Shipment Id",
+      "type": "string"
+    },
+    "source_system": {
+      "enum": [
+        "TMS",
+        "WMS",
+        "ELD",
+        "EDI_214"
+      ],
+      "title": "Source System",
+      "type": "string"
+    }
+  },
+  "required": [
+    "event_id",
+    "shipment_id",
+    "facility_id",
+    "carrier_scac",
+    "event_type",
+    "event_timestamp_utc",
+    "ingested_timestamp_utc",
+    "source_system",
+    "payload_hash"
+  ],
+  "title": "PhysicalEvidenceEvent",
+  "type": "object"
+}

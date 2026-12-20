@@ -1,0 +1,122 @@
+{
+  "$defs": {
+    "AccountCode": {
+      "description": "Double-entry Transportation Freight Subledger Chart of Accounts.",
+      "enum": [
+        "5100_FREIGHT_EXPENSE",
+        "2110_ACCRUED_FREIGHT_LIABILITY",
+        "2010_ACCOUNTS_PAYABLE",
+        "2120_DISPUTE_HOLD_RESERVE",
+        "5190_PURCHASE_PRICE_VARIANCE"
+      ],
+      "title": "AccountCode",
+      "type": "string"
+    },
+    "JournalLeg": {
+      "description": "Single Debit or Credit leg within a balanced double-entry subledger posting.",
+      "properties": {
+        "account": {
+          "$ref": "#/$defs/AccountCode"
+        },
+        "amount_usd": {
+          "title": "Amount Usd",
+          "type": "string"
+        },
+        "side": {
+          "enum": [
+            "DEBIT",
+            "CREDIT"
+          ],
+          "title": "Side",
+          "type": "string"
+        }
+      },
+      "required": [
+        "account",
+        "side",
+        "amount_usd"
+      ],
+      "title": "JournalLeg",
+      "type": "object"
+    },
+    "LedgerEntryType": {
+      "description": "Append-only financial accrual, voucher-clearing, and adjustment ledger event types.",
+      "enum": [
+        "INITIAL_ACCRUAL",
+        "OPEN_PERIOD_ACCRUAL_UPDATE",
+        "SETTLEMENT_MATCH",
+        "SHORT_PAY_HOLD",
+        "DISPUTE_CLEARANCE",
+        "OPEN_PERIOD_COMPENSATION"
+      ],
+      "title": "LedgerEntryType",
+      "type": "string"
+    }
+  },
+  "description": "Append-only double-entry financial ledger posting preserving closed-period immutability.",
+  "properties": {
+    "amount_delta_usd": {
+      "title": "Amount Delta Usd",
+      "type": "string"
+    },
+    "entry_hash": {
+      "default": "",
+      "title": "Entry Hash",
+      "type": "string"
+    },
+    "entry_id": {
+      "title": "Entry Id",
+      "type": "string"
+    },
+    "entry_type": {
+      "$ref": "#/$defs/LedgerEntryType"
+    },
+    "fiscal_period": {
+      "pattern": "^\\d{4}-\\d{2}$",
+      "title": "Fiscal Period",
+      "type": "string"
+    },
+    "journal_legs": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/JournalLeg"
+      },
+      "title": "Journal Legs",
+      "type": "array"
+    },
+    "notes": {
+      "default": "",
+      "title": "Notes",
+      "type": "string"
+    },
+    "posted_at_utc": {
+      "format": "date-time",
+      "title": "Posted At Utc",
+      "type": "string"
+    },
+    "prev_entry_hash": {
+      "default": "",
+      "title": "Prev Entry Hash",
+      "type": "string"
+    },
+    "reference_id": {
+      "title": "Reference Id",
+      "type": "string"
+    },
+    "shipment_id": {
+      "title": "Shipment Id",
+      "type": "string"
+    }
+  },
+  "required": [
+    "entry_id",
+    "shipment_id",
+    "fiscal_period",
+    "entry_type",
+    "amount_delta_usd",
+    "reference_id",
+    "posted_at_utc"
+  ],
+  "title": "LedgerEntry",
+  "type": "object"
+}

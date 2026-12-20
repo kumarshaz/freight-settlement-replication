@@ -1,0 +1,62 @@
+{
+  "benchmark_id": "cloud-gpu-finops-focus-lbnl-calibration-v1",
+  "description": "Pinned public reference taxonomy and empirical benchmarks for Domain Pack B (Cloud / AI GPU Cluster FinOps) grounded in FinOps FOCUS 1.0, LBNL (Dec 2024), public hyperscaler 8xH100 node pricing, and U.S. EIA 2025 wholesale power hubs.",
+  "sources": {
+    "finops_focus_1_0": {
+      "citation": "FinOps Foundation, FinOps Open Cost and Usage Specification (FOCUS) v1.0.",
+      "charge_categories": [
+        "Usage",
+        "Purchase",
+        "Adjustment",
+        "Credit",
+        "Tax"
+      ],
+      "committed_pricing_category": "Committed",
+      "overage_pricing_category": "Standard",
+      "commitment_used_status": "Used",
+      "mapping_note": "Committed GPU reservation usage maps to LNH; regional wholesale power index pass-through maps to FSC; provisioning/retry overage beyond SLA grace maps to DET; egress/mount fees map to LMP."
+    },
+    "lbnl_2024_datacenter_energy": {
+      "citation": "Lawrence Berkeley National Laboratory (LBNL), '2024 United States Data Center Energy Usage Report', U.S. Department of Energy, December 2024.",
+      "us_fleet_average_pue_2023": 1.4,
+      "projected_liquid_cooled_pue_2028_range": [
+        1.15,
+        1.35
+      ],
+      "total_us_datacenter_twh_2023": 176.0,
+      "projected_us_datacenter_twh_2028_range": [
+        325.0,
+        580.0
+      ],
+      "ai_rack_kw_range": [
+        40,
+        120
+      ]
+    },
+    "public_gpu_list_rate_anchors_usd_per_gpu_hr": {
+      "aws_p5_48xlarge_8x_h100_range": [
+        6.88,
+        12.29
+      ],
+      "gcp_a3_highgpu_8g_8x_h100_range": [
+        10.98,
+        11.06
+      ],
+      "azure_nd96isr_h100_v5": 12.29,
+      "note": "Synthetic reference provider catalogs in gpu_providers.csv and cluster_workload_queues.csv model discounted 1-yr committed reservation rates ($1.45-$6.95/GPU-hr across L40S/A100/H100 SKUs) with explicit simulation framing."
+    },
+    "eia_wholesale_electricity_2025": {
+      "citation": "U.S. Energy Information Administration (EIA), Wholesale Electricity and Natural Gas Market Data (ICE 2025 Final).",
+      "source_url": "https://www.eia.gov/electricity/wholesale/xls/archive/ice_electric-2025final.xlsx",
+      "hubs_covered": [
+        "PJM WH Real Time Peak",
+        "Indiana Hub RT Peak",
+        "Mid C Peak",
+        "NP15 EZ Gen DA LMP Peak",
+        "SP15 EZ Gen DA LMP Peak",
+        "Nepool MH DA LMP Peak",
+        "Palo Verde Peak"
+      ]
+    }
+  }
+}

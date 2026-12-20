@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "domain_pack": "cloud_gpu_finops",
+  "pinned_at_utc": "2026-12-13T03:39:16.357839+00:00",
+  "disclosure": "Wholesale electricity prices are authentic U.S. EIA 2025 ICE market trades; gpu_providers.csv and cluster_workload_queues.csv are reference calibration catalogs bounded to LBNL (2024) PUE and public hyperscaler GPU list rates for simulation.",
+  "anchors": {
+    "eia_wholesale_electricity_2025": {
+      "pinned_file": "eia_ice_electric_2025final.xlsx",
+      "source_url": "https://www.eia.gov/electricity/wholesale/xls/archive/ice_electric-2025final.xlsx",
+      "bytes": 92432,
+      "sha256": "5890d90e227ddff14e2beadf231a7a5792c6328f697466f4e2383982a600780b"
+    },
+    "finops_focus_and_lbnl_benchmarks": {
+      "pinned_file": "finops_focus_and_lbnl_benchmarks.json",
+      "bytes": 2502,
+      "sha256": "ba956fb5046c46690410748508db59d511ed46fc51317671c733326e4a3d9f89"
+    },
+    "gpu_providers_reference": {
+      "pinned_file": "gpu_providers.csv",
+      "rows": 50,
+      "bytes": 3967,
+      "sha256": "9a74da071b66532480aa2a3c2b330d799542acbdd07f3a156cb7d395793d76c9"
+    },
+    "cluster_workload_queues_reference": {
+      "pinned_file": "cluster_workload_queues.csv",
+      "rows": 50,
+      "bytes": 5484,
+      "sha256": "869dee79e049d95ea2cc36a06f1673a265116d8aa1759634aaafea90a034d7de"
+    }
+  },
+  "file_sha256_map": {
+    "cluster_workload_queues.csv": "869dee79e049d95ea2cc36a06f1673a265116d8aa1759634aaafea90a034d7de",
+    "eia_ice_electric_2025final.xlsx": "5890d90e227ddff14e2beadf231a7a5792c6328f697466f4e2383982a600780b",
+    "finops_focus_and_lbnl_benchmarks.json": "ba956fb5046c46690410748508db59d511ed46fc51317671c733326e4a3d9f89",
+    "gpu_providers.csv": "9a74da071b66532480aa2a3c2b330d799542acbdd07f3a156cb7d395793d76c9"
+  }
+}

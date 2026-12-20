@@ -1,0 +1,78 @@
+# Mode B Replication Dataset Manifest (Derived from SHA-256 provenance_manifest.json)
+schema_version = "1.0"
+mode = "mode_b_full_raw_ingestion"
+scaffold_status = "PINNED_FROM_PROVENANCE_MANIFEST"
+package_slug = "freight-settlement"
+
+[[datasets]]
+id = "atri_dot_49cfr_benchmarks"
+target_dir = "data/raw"
+pinned_file = "empirical_detention_and_regulatory_benchmarks.json"
+sha256 = "b5ca0259fd81ee166803430ddd33e62e8176d0e1b52a5e1fc146072c1abfb8a5"
+size_bytes = 2555
+
+[[datasets]]
+id = "bts_faf5_metadata"
+target_dir = "data/raw"
+pinned_file = "FAF5_metadata.xlsx"
+sha256 = "f48e2cc5be9e305a5c4dabe1de6f15632d85744e1c318e172c8989bfd601c119"
+size_bytes = 28768
+source_url = "https://faf.ornl.gov/faf5/data/FAF5_metadata.xlsx"
+
+[[datasets]]
+id = "bts_faf5_od"
+target_dir = "data/raw"
+pinned_file = "bts_faf5_domestic_truck_od.csv"
+sha256 = "e704bbc32af43ea345fa56d9a017621944a72ec470803d17491e8464a40b7241"
+size_bytes = 291911
+expected_rows = 2500
+source_url = "https://faf.ornl.gov/faf5/Data/Download_Files/FAF5.7.1_2018-2024.zip"
+
+[[datasets]]
+id = "eia_weekly_diesel"
+target_dir = "data/raw"
+pinned_file = "eia_psw18vwall.xls"
+sha256 = "ff2fd9a59e0e2f6d983f858c7591a2bff28bfc299d9fce02f000b44901cf9e2a"
+size_bytes = 767488
+expected_rows = 1705
+source_url = "https://www.eia.gov/petroleum/gasdiesel/xls/psw18vwall.xls"
+
+[[datasets]]
+id = "fmcsa_census"
+target_dir = "data/raw"
+pinned_file = "fmcsa_census_active_truckload.csv"
+sha256 = "62a59ade1b5d8ab1393c04a059392a6f72bcc3af47cc8086122f3bcb43636794"
+size_bytes = 373144
+expected_rows = 2500
+source_url = "https://data.transportation.gov/resource/az4n-8mr2.csv?$select=dot_number,legal_name,dba_name,status_code,carrier_operation,classdef,phy_city,phy_state,phy_zip,power_units,truck_units,fleetsize,total_drivers,docket1prefix,docket1,crgo_genfreight,mcs150_date&$where=status_code='A' AND carrier_operation='A' AND crgo_genfreight='X' AND phy_country='US' AND power_units IS NOT NULL AND power_units != '0' AND classdef like '%AUTHORIZED FOR HIRE%'&$order=dot_number ASC&$limit=2500"
+
+[[datasets]]
+id = "cluster_workload_queues_reference"
+target_dir = "data/finops"
+pinned_file = "cluster_workload_queues.csv"
+sha256 = "869dee79e049d95ea2cc36a06f1673a265116d8aa1759634aaafea90a034d7de"
+size_bytes = 5484
+expected_rows = 50
+
+[[datasets]]
+id = "eia_wholesale_electricity_2025"
+target_dir = "data/finops"
+pinned_file = "eia_ice_electric_2025final.xlsx"
+sha256 = "5890d90e227ddff14e2beadf231a7a5792c6328f697466f4e2383982a600780b"
+size_bytes = 92432
+source_url = "https://www.eia.gov/electricity/wholesale/xls/archive/ice_electric-2025final.xlsx"
+
+[[datasets]]
+id = "finops_focus_and_lbnl_benchmarks"
+target_dir = "data/finops"
+pinned_file = "finops_focus_and_lbnl_benchmarks.json"
+sha256 = "ba956fb5046c46690410748508db59d511ed46fc51317671c733326e4a3d9f89"
+size_bytes = 2502
+
+[[datasets]]
+id = "gpu_providers_reference"
+target_dir = "data/finops"
+pinned_file = "gpu_providers.csv"
+sha256 = "9a74da071b66532480aa2a3c2b330d799542acbdd07f3a156cb7d395793d76c9"
+size_bytes = 3967
+expected_rows = 50

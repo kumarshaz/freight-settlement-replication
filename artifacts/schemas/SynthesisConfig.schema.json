@@ -1,0 +1,166 @@
+{
+  "$defs": {
+    "FaultRegimeConfig": {
+      "description": "Calibrated fault injection probabilities & adversarial boundary stress settings.",
+      "properties": {
+        "adversarial_rebill_dup_prob": {
+          "default": 0.0,
+          "maximum": 1.0,
+          "minimum": 0.0,
+          "title": "Adversarial Rebill Dup Prob",
+          "type": "number"
+        },
+        "allow_compound_faults": {
+          "default": false,
+          "title": "Allow Compound Faults",
+          "type": "boolean"
+        },
+        "balanced_fsc_drift": {
+          "default": false,
+          "title": "Balanced Fsc Drift",
+          "type": "boolean"
+        },
+        "continuous_boundary_dwell": {
+          "default": false,
+          "title": "Continuous Boundary Dwell",
+          "type": "boolean"
+        },
+        "drift_cohort_size": {
+          "default": 3,
+          "minimum": 0,
+          "title": "Drift Cohort Size",
+          "type": "integer"
+        },
+        "drift_slope_per_30d": {
+          "default": 0.12,
+          "minimum": 0.0,
+          "title": "Drift Slope Per 30D",
+          "type": "number"
+        },
+        "drift_target_cap": {
+          "default": 0.36,
+          "maximum": 0.95,
+          "minimum": 0.05,
+          "title": "Drift Target Cap",
+          "type": "number"
+        },
+        "duplicate_claim_prob": {
+          "default": 0.02,
+          "maximum": 1.0,
+          "minimum": 0.0,
+          "title": "Duplicate Claim Prob",
+          "type": "number"
+        },
+        "heterogeneous_facility_baselines": {
+          "default": false,
+          "title": "Heterogeneous Facility Baselines",
+          "type": "boolean"
+        },
+        "legit_unlinked_lumper_prob": {
+          "default": 0.0,
+          "maximum": 1.0,
+          "minimum": 0.0,
+          "title": "Legit Unlinked Lumper Prob",
+          "type": "number"
+        },
+        "out_of_order_ev_prob": {
+          "default": 0.05,
+          "maximum": 1.0,
+          "minimum": 0.0,
+          "title": "Out Of Order Ev Prob",
+          "type": "number"
+        },
+        "stale_fsc_prob": {
+          "default": 0.04,
+          "maximum": 1.0,
+          "minimum": 0.0,
+          "title": "Stale Fsc Prob",
+          "type": "number"
+        },
+        "supplemental_det_invoice_prob": {
+          "default": 0.0,
+          "maximum": 1.0,
+          "minimum": 0.0,
+          "title": "Supplemental Det Invoice Prob",
+          "type": "number"
+        },
+        "telemetry_clock_skew_max_min": {
+          "default": 0,
+          "maximum": 60,
+          "minimum": 0,
+          "title": "Telemetry Clock Skew Max Min",
+          "type": "integer"
+        },
+        "unverified_acc_prob": {
+          "default": 0.03,
+          "maximum": 1.0,
+          "minimum": 0.0,
+          "title": "Unverified Acc Prob",
+          "type": "number"
+        },
+        "vendor_wide_drift": {
+          "default": false,
+          "title": "Vendor Wide Drift",
+          "type": "boolean"
+        },
+        "wms_dock_dropout_prob": {
+          "default": 0.0,
+          "maximum": 1.0,
+          "minimum": 0.0,
+          "title": "Wms Dock Dropout Prob",
+          "type": "number"
+        }
+      },
+      "title": "FaultRegimeConfig",
+      "type": "object"
+    }
+  },
+  "description": "Deterministic configuration for an open-data-grounded benchmark run.",
+  "properties": {
+    "duration_days": {
+      "default": 180,
+      "exclusiveMinimum": 0,
+      "title": "Duration Days",
+      "type": "integer"
+    },
+    "fault_regime": {
+      "$ref": "#/$defs/FaultRegimeConfig"
+    },
+    "num_carriers": {
+      "default": 50,
+      "exclusiveMinimum": 0,
+      "title": "Num Carriers",
+      "type": "integer"
+    },
+    "num_lanes": {
+      "default": 25,
+      "exclusiveMinimum": 0,
+      "title": "Num Lanes",
+      "type": "integer"
+    },
+    "num_shipments": {
+      "default": 10000,
+      "exclusiveMinimum": 0,
+      "title": "Num Shipments",
+      "type": "integer"
+    },
+    "output_dir": {
+      "default": "artifacts/synth_run",
+      "format": "path",
+      "title": "Output Dir",
+      "type": "string"
+    },
+    "seed": {
+      "default": 42,
+      "title": "Seed",
+      "type": "integer"
+    },
+    "start_date": {
+      "default": "2025-01-01",
+      "title": "Start Date",
+      "type": "string"
+    }
+  },
+  "title": "SynthesisConfig",
+  "type": "object"
+}

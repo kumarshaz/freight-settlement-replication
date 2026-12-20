@@ -1,0 +1,35 @@
+{
+  "benchmark_id": "us-ftl-empirical-detention-and-49cfr-calibration-v1",
+  "description": "Pinned empirical and regulatory calibration parameters from ATRI (2024), U.S. DOT OIG CR-2018-019 (2018), and 49 CFR Parts 377-378 for multi-source distribution triangulation.",
+  "sources": {
+    "atri_2024_detention": {
+      "citation": "American Transportation Research Institute (ATRI), 'Costs and Consequences of Truck Driver Detention: A Comprehensive Analysis', September 2024.",
+      "industry_standard_free_time_minutes": 120,
+      "overall_stops_detained_pct": 39.3,
+      "reefer_stops_detained_pct": 56.2,
+      "spot_market_stops_detained_pct": 42.5,
+      "fleets_billing_detention_pct": 94.5,
+      "billed_detention_invoices_paid_upper_bound_pct": 50.0,
+      "annual_direct_fleet_cost_billion_usd": 3.6,
+      "annual_lost_productivity_billion_usd": 11.5,
+      "annual_total_economic_impact_billion_usd": 15.1,
+      "calibration_note": "Note distinction between raw physical dwell >2h across all stops (39.3% overall, 56.2% reefer) vs. contractually eligible & paid AP detention settlements (<50% collection rate, modeled across 4% standard dry-van, 10% cross-dock, and 22% refrigerated contracted baselines in Stress C)."
+    },
+    "dot_oig_2018_detention": {
+      "citation": "U.S. Department of Transportation Office of Inspector General (OIG), 'Estimates Show Commercial Driver Detention Increases Crash Risks and Costs, but Current Data Limit Further Analysis', Report CR-2018-019 (Project ST2018019), January 31, 2018.",
+      "incremental_dwell_minutes_unit": 15,
+      "expected_crash_rate_increase_pct_per_15m": 6.2,
+      "annual_driver_earnings_loss_billion_usd_range": [1.1, 1.3],
+      "annual_tl_carrier_net_income_loss_million_usd_range": [250.6, 302.9]
+    },
+    "ecfr_49_cfr_parts_377_378": {
+      "citation": "Code of Federal Regulations, Title 49, Part 377 (49 CFR 377.203 Extension of Credit; 49 CFR 377.205 Presentation of Freight Bills) and Part 378 (Overcharge, Duplicate Payment, or Overcollection Claims).",
+      "initial_bill_presentation_business_days": 7,
+      "supplemental_billing_rule": "49 CFR 377.205(d): When sufficient information is not available at billing point to compute tariff/accessorial charges, carrier presents supplemental bill once information becomes available.",
+      "standard_credit_period_calendar_days": 15,
+      "maximum_tariff_credit_period_calendar_days": 30,
+      "duplicate_overcharge_acknowledgment_days": 30,
+      "duplicate_overcharge_disposition_days": 60
+    }
+  }
+}

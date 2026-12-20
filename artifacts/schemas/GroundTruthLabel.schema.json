@@ -1,0 +1,53 @@
+{
+  "$defs": {
+    "FaultClass": {
+      "description": "Calibrated fault taxonomy injected by the benchmark generator.",
+      "enum": [
+        "NONE",
+        "CLASS_A",
+        "CLASS_B",
+        "CLASS_C",
+        "CLASS_D_DUP",
+        "CLASS_D_OOO"
+      ],
+      "title": "FaultClass",
+      "type": "string"
+    }
+  },
+  "description": "Benchmark evaluation ground-truth record emitted alongside synthetic streams.",
+  "properties": {
+    "cohort_key": {
+      "default": "",
+      "title": "Cohort Key",
+      "type": "string"
+    },
+    "delta_usd": {
+      "title": "Delta Usd",
+      "type": "string"
+    },
+    "fault_class": {
+      "$ref": "#/$defs/FaultClass"
+    },
+    "invoice_number": {
+      "title": "Invoice Number",
+      "type": "string"
+    },
+    "notes": {
+      "default": "",
+      "title": "Notes",
+      "type": "string"
+    },
+    "shipment_id": {
+      "title": "Shipment Id",
+      "type": "string"
+    }
+  },
+  "required": [
+    "shipment_id",
+    "invoice_number",
+    "fault_class",
+    "delta_usd"
+  ],
+  "title": "GroundTruthLabel",
+  "type": "object"
+}

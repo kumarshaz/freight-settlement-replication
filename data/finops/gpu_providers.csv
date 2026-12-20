@@ -1,0 +1,51 @@
+provider_code,account_id,provider_name,region_primary,tier,committed_gpus
+HYAA,ACCT-1001,Hyperscale Reserve Pool #01 (Reference),US-EAST,Tier-1,544
+NEAB,ACCT-1002,Neocloud Bare-Metal GPU #02 (Reference),US-WEST,Tier-1,320
+COAC,ACCT-1003,Colocation Liquid-Cooled #03 (Reference),US-CENTRAL,Tier-2,224
+EDAD,ACCT-1004,Regional Inference Fleet #04 (Reference),US-NORTHEAST,Tier-3,64
+HYAE,ACCT-1005,Hyperscale Reserve Pool #05 (Reference),US-SOUTHWEST,Tier-1,544
+NEAF,ACCT-1006,Neocloud Bare-Metal GPU #06 (Reference),US-EAST,Tier-1,320
+COAG,ACCT-1007,Colocation Liquid-Cooled #07 (Reference),US-WEST,Tier-2,224
+EDAH,ACCT-1008,Regional Inference Fleet #08 (Reference),US-CENTRAL,Tier-3,64
+HYAI,ACCT-1009,Hyperscale Reserve Pool #09 (Reference),US-NORTHEAST,Tier-1,544
+NEAJ,ACCT-1010,Neocloud Bare-Metal GPU #10 (Reference),US-SOUTHWEST,Tier-1,320
+COAK,ACCT-1011,Colocation Liquid-Cooled #11 (Reference),US-EAST,Tier-2,224
+EDAL,ACCT-1012,Regional Inference Fleet #12 (Reference),US-WEST,Tier-3,64
+HYAM,ACCT-1013,Hyperscale Reserve Pool #13 (Reference),US-CENTRAL,Tier-1,544
+NEAN,ACCT-1014,Neocloud Bare-Metal GPU #14 (Reference),US-NORTHEAST,Tier-1,320
+COAO,ACCT-1015,Colocation Liquid-Cooled #15 (Reference),US-SOUTHWEST,Tier-2,224
+EDAP,ACCT-1016,Regional Inference Fleet #16 (Reference),US-EAST,Tier-3,64
+HYAQ,ACCT-1017,Hyperscale Reserve Pool #17 (Reference),US-WEST,Tier-1,544
+NEAR,ACCT-1018,Neocloud Bare-Metal GPU #18 (Reference),US-CENTRAL,Tier-1,320
+COAS,ACCT-1019,Colocation Liquid-Cooled #19 (Reference),US-NORTHEAST,Tier-2,224
+EDAT,ACCT-1020,Regional Inference Fleet #20 (Reference),US-SOUTHWEST,Tier-3,64
+HYAU,ACCT-1021,Hyperscale Reserve Pool #21 (Reference),US-EAST,Tier-1,544
+NEAV,ACCT-1022,Neocloud Bare-Metal GPU #22 (Reference),US-WEST,Tier-1,320
+COAW,ACCT-1023,Colocation Liquid-Cooled #23 (Reference),US-CENTRAL,Tier-2,224
+EDAX,ACCT-1024,Regional Inference Fleet #24 (Reference),US-NORTHEAST,Tier-3,64
+HYAY,ACCT-1025,Hyperscale Reserve Pool #25 (Reference),US-SOUTHWEST,Tier-1,544
+NEAZ,ACCT-1026,Neocloud Bare-Metal GPU #26 (Reference),US-EAST,Tier-1,320
+COBA,ACCT-1027,Colocation Liquid-Cooled #27 (Reference),US-WEST,Tier-2,224
+EDBB,ACCT-1028,Regional Inference Fleet #28 (Reference),US-CENTRAL,Tier-3,64
+HYBC,ACCT-1029,Hyperscale Reserve Pool #29 (Reference),US-NORTHEAST,Tier-1,544
+NEBD,ACCT-1030,Neocloud Bare-Metal GPU #30 (Reference),US-SOUTHWEST,Tier-1,320
+COBE,ACCT-1031,Colocation Liquid-Cooled #31 (Reference),US-EAST,Tier-2,224
+EDBF,ACCT-1032,Regional Inference Fleet #32 (Reference),US-WEST,Tier-3,64
+HYBG,ACCT-1033,Hyperscale Reserve Pool #33 (Reference),US-CENTRAL,Tier-1,544
+NEBH,ACCT-1034,Neocloud Bare-Metal GPU #34 (Reference),US-NORTHEAST,Tier-1,320
+COBI,ACCT-1035,Colocation Liquid-Cooled #35 (Reference),US-SOUTHWEST,Tier-2,224
+EDBJ,ACCT-1036,Regional Inference Fleet #36 (Reference),US-EAST,Tier-3,64
+HYBK,ACCT-1037,Hyperscale Reserve Pool #37 (Reference),US-WEST,Tier-1,544
+NEBL,ACCT-1038,Neocloud Bare-Metal GPU #38 (Reference),US-CENTRAL,Tier-1,320
+COBM,ACCT-1039,Colocation Liquid-Cooled #39 (Reference),US-NORTHEAST,Tier-2,224
+EDBN,ACCT-1040,Regional Inference Fleet #40 (Reference),US-SOUTHWEST,Tier-3,64
+HYBO,ACCT-1041,Hyperscale Reserve Pool #41 (Reference),US-EAST,Tier-1,544
+NEBP,ACCT-1042,Neocloud Bare-Metal GPU #42 (Reference),US-WEST,Tier-1,320
+COBQ,ACCT-1043,Colocation Liquid-Cooled #43 (Reference),US-CENTRAL,Tier-2,224
+EDBR,ACCT-1044,Regional Inference Fleet #44 (Reference),US-NORTHEAST,Tier-3,64
+HYBS,ACCT-1045,Hyperscale Reserve Pool #45 (Reference),US-SOUTHWEST,Tier-1,544
+NEBT,ACCT-1046,Neocloud Bare-Metal GPU #46 (Reference),US-EAST,Tier-1,320
+COBU,ACCT-1047,Colocation Liquid-Cooled #47 (Reference),US-WEST,Tier-2,224
+EDBV,ACCT-1048,Regional Inference Fleet #48 (Reference),US-CENTRAL,Tier-3,64
+HYBW,ACCT-1049,Hyperscale Reserve Pool #49 (Reference),US-NORTHEAST,Tier-1,544
+NEBX,ACCT-1050,Neocloud Bare-Metal GPU #50 (Reference),US-SOUTHWEST,Tier-1,320

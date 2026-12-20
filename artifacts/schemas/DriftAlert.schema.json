@@ -1,0 +1,174 @@
+{
+  "$defs": {
+    "ChargeCode": {
+      "description": "Standardized US Truckload (FTL) freight billing charge codes.",
+      "enum": [
+        "LNH",
+        "FSC",
+        "DET",
+        "LMP",
+        "LFG"
+      ],
+      "title": "ChargeCode",
+      "type": "string"
+    }
+  },
+  "description": "Plane 2 explainable cohort drift alert with shipper-vs.-carrier attribution.",
+  "properties": {
+    "alert_id": {
+      "title": "Alert Id",
+      "type": "string"
+    },
+    "attribution": {
+      "default": "carrier_moral_hazard",
+      "enum": [
+        "carrier_moral_hazard",
+        "facility_congestion",
+        "mixed"
+      ],
+      "title": "Attribution",
+      "type": "string"
+    },
+    "baseline_rate": {
+      "title": "Baseline Rate",
+      "type": "string"
+    },
+    "bonferroni_alpha": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Bonferroni Alpha"
+    },
+    "carrier_scac": {
+      "title": "Carrier Scac",
+      "type": "string"
+    },
+    "charge_code": {
+      "$ref": "#/$defs/ChargeCode"
+    },
+    "cohort_scope": {
+      "default": "carrier_facility",
+      "enum": [
+        "carrier_facility",
+        "vendor_rollup"
+      ],
+      "title": "Cohort Scope",
+      "type": "string"
+    },
+    "detector_mode": {
+      "default": "exact_binomial_bonferroni",
+      "title": "Detector Mode",
+      "type": "string"
+    },
+    "e_value": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "E Value"
+    },
+    "estimated_exposure_usd": {
+      "title": "Estimated Exposure Usd",
+      "type": "string"
+    },
+    "ewma_value": {
+      "title": "Ewma Value",
+      "type": "string"
+    },
+    "exact_binomial_p": {
+      "default": "0.000000",
+      "title": "Exact Binomial P",
+      "type": "string"
+    },
+    "explanation": {
+      "title": "Explanation",
+      "type": "string"
+    },
+    "facility_id": {
+      "title": "Facility Id",
+      "type": "string"
+    },
+    "facility_peer_rate": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Facility Peer Rate"
+    },
+    "first_triggered_utc": {
+      "anyOf": [
+        {
+          "format": "date-time",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "First Triggered Utc"
+    },
+    "n_shipments": {
+      "exclusiveMinimum": 0,
+      "title": "N Shipments",
+      "type": "integer"
+    },
+    "observed_rate": {
+      "title": "Observed Rate",
+      "type": "string"
+    },
+    "window_days": {
+      "exclusiveMinimum": 0,
+      "title": "Window Days",
+      "type": "integer"
+    },
+    "window_end_utc": {
+      "format": "date-time",
+      "title": "Window End Utc",
+      "type": "string"
+    },
+    "window_start_utc": {
+      "format": "date-time",
+      "title": "Window Start Utc",
+      "type": "string"
+    },
+    "z_score": {
+      "title": "Z Score",
+      "type": "string"
+    }
+  },
+  "required": [
+    "alert_id",
+    "carrier_scac",
+    "facility_id",
+    "charge_code",
+    "window_days",
+    "window_start_utc",
+    "window_end_utc",
+    "n_shipments",
+    "baseline_rate",
+    "observed_rate",
+    "ewma_value",
+    "z_score",
+    "estimated_exposure_usd",
+    "explanation"
+  ],
+  "title": "DriftAlert",
+  "type": "object"
+}

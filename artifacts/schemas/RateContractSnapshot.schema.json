@@ -1,0 +1,82 @@
+{
+  "description": "Immutable commercial & EIA rate-index binding captured at tender time.",
+  "properties": {
+    "base_rate_per_mile": {
+      "title": "Base Rate Per Mile",
+      "type": "string"
+    },
+    "carrier_dot": {
+      "title": "Carrier Dot",
+      "type": "string"
+    },
+    "carrier_scac": {
+      "title": "Carrier Scac",
+      "type": "string"
+    },
+    "contract_id": {
+      "title": "Contract Id",
+      "type": "string"
+    },
+    "contracted_miles": {
+      "exclusiveMinimum": 0,
+      "title": "Contracted Miles",
+      "type": "integer"
+    },
+    "dest_zone": {
+      "title": "Dest Zone",
+      "type": "string"
+    },
+    "detention_rate_per_hour": {
+      "default": "75.00",
+      "title": "Detention Rate Per Hour",
+      "type": "string"
+    },
+    "eia_diesel_price": {
+      "title": "Eia Diesel Price",
+      "type": "string"
+    },
+    "eia_index_week": {
+      "format": "date",
+      "title": "Eia Index Week",
+      "type": "string"
+    },
+    "eia_padd_region": {
+      "title": "Eia Padd Region",
+      "type": "string"
+    },
+    "free_detention_minutes": {
+      "default": 120,
+      "minimum": 0,
+      "title": "Free Detention Minutes",
+      "type": "integer"
+    },
+    "fsc_mpg_divisor": {
+      "default": "6.0",
+      "title": "Fsc Mpg Divisor",
+      "type": "string"
+    },
+    "fsc_peg_price": {
+      "default": "1.25",
+      "title": "Fsc Peg Price",
+      "type": "string"
+    },
+    "origin_zone": {
+      "title": "Origin Zone",
+      "type": "string"
+    }
+  },
+  "required": [
+    "contract_id",
+    "carrier_scac",
+    "carrier_dot",
+    "origin_zone",
+    "dest_zone",
+    "contracted_miles",
+    "base_rate_per_mile",
+    "eia_padd_region",
+    "eia_index_week",
+    "eia_diesel_price"
+  ],
+  "title": "RateContractSnapshot",
+  "type": "object"
+}

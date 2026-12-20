@@ -1,0 +1,50 @@
+{
+  "description": "100% reproducibility manifest emitted for every benchmark synthesis run.",
+  "properties": {
+    "generated_at_utc": {
+      "format": "date-time",
+      "title": "Generated At Utc",
+      "type": "string"
+    },
+    "open_data_hashes": {
+      "additionalProperties": {
+        "type": "string"
+      },
+      "title": "Open Data Hashes",
+      "type": "object"
+    },
+    "output_file_hashes": {
+      "additionalProperties": {
+        "type": "string"
+      },
+      "title": "Output File Hashes",
+      "type": "object"
+    },
+    "record_counts": {
+      "additionalProperties": {
+        "type": "integer"
+      },
+      "title": "Record Counts",
+      "type": "object"
+    },
+    "seed": {
+      "title": "Seed",
+      "type": "integer"
+    },
+    "synthesis_config": {
+      "additionalProperties": true,
+      "title": "Synthesis Config",
+      "type": "object"
+    }
+  },
+  "required": [
+    "seed",
+    "generated_at_utc",
+    "synthesis_config",
+    "open_data_hashes",
+    "output_file_hashes",
+    "record_counts"
+  ],
+  "title": "RunManifest",
+  "type": "object"
+}

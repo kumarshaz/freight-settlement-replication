@@ -1,0 +1,90 @@
+{
+  "$defs": {
+    "ChargeCode": {
+      "description": "Standardized US Truckload (FTL) freight billing charge codes.",
+      "enum": [
+        "LNH",
+        "FSC",
+        "DET",
+        "LMP",
+        "LFG"
+      ],
+      "title": "ChargeCode",
+      "type": "string"
+    },
+    "LineItem": {
+      "description": "Immutable freight invoice or shadow-invoice line item.",
+      "properties": {
+        "amount_usd": {
+          "title": "Amount Usd",
+          "type": "string"
+        },
+        "charge_code": {
+          "$ref": "#/$defs/ChargeCode"
+        },
+        "evidence_event_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Evidence Event Ids",
+          "type": "array"
+        },
+        "facility_id": {
+          "default": "",
+          "title": "Facility Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "charge_code",
+        "amount_usd"
+      ],
+      "title": "LineItem",
+      "type": "object"
+    }
+  },
+  "description": "Deterministically computed expected settlement before EDI 210 arrives.",
+  "properties": {
+    "computed_at_utc": {
+      "format": "date-time",
+      "title": "Computed At Utc",
+      "type": "string"
+    },
+    "contract_id": {
+      "title": "Contract Id",
+      "type": "string"
+    },
+    "fiscal_period": {
+      "pattern": "^\\d{4}-\\d{2}$",
+      "title": "Fiscal Period",
+      "type": "string"
+    },
+    "line_items": {
+      "items": {
+        "$ref": "#/$defs/LineItem"
+      },
+      "title": "Line Items",
+      "type": "array"
+    },
+    "shipment_id": {
+      "title": "Shipment Id",
+      "type": "string"
+    },
+    "total_expected_usd": {
+      "description": "Exact Decimal sum of expected line items.",
+      "readOnly": true,
+      "title": "Total Expected Usd",
+      "type": "string"
+    }
+  },
+  "required": [
+    "shipment_id",
+    "contract_id",
+    "fiscal_period",
+    "computed_at_utc",
+    "line_items",
+    "total_expected_usd"
+  ],
+  "title": "ShadowInvoice",
+  "type": "object"
+}

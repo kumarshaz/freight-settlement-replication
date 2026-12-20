@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+title: "Replication Package: Bi-Temporal Shadow Settlement and Compliant Accessorial Creep: A Design-Science Architecture for Noisy Freight Accounts Payable"
+message: "If you use this replication package or dataset, please cite it using the metadata below."
+type: dataset
+version: "1.0.0"
+date-released: "2026-12-20"
+license: Apache-2.0
+repository-code: "https://github.com/kumarshaz/freight-settlement-replication"
+authors:
+  - family-names: "Kumar"
+    given-names: "Shashi Nath"
+    orcid: "https://orcid.org/0009-0001-2864-4241"
+preferred-citation:
+  type: article
+  title: "Bi-Temporal Shadow Settlement and Compliant Accessorial Creep: A Design-Science Architecture for Noisy Freight Accounts Payable"
+  authors:
+    - family-names: "Kumar"
+      given-names: "Shashi Nath"
+      orcid: "https://orcid.org/0009-0001-2864-4241"
+  year: 2026
+  institution:
+    name: "Independent Researcher"
+  notes: "Zenodo DOI and SSRN Abstract ID pending reservation/submission."
+keywords:
+  - "transportation finance"
+  - "freight accounts payable"
+  - "bi-temporal accounting"
+  - "double-entry subledger"
+  - "accessorial creep"
+  - "anytime-valid e-detectors"
+  - "empirical Bayes"
+  - "hexagonal architecture"
+  - "design science research"
+  - "replication package"

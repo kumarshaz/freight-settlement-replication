@@ -1,0 +1,44 @@
+{
+  "$defs": {
+    "ChargeCode": {
+      "description": "Standardized US Truckload (FTL) freight billing charge codes.",
+      "enum": [
+        "LNH",
+        "FSC",
+        "DET",
+        "LMP",
+        "LFG"
+      ],
+      "title": "ChargeCode",
+      "type": "string"
+    }
+  },
+  "description": "Immutable freight invoice or shadow-invoice line item.",
+  "properties": {
+    "amount_usd": {
+      "title": "Amount Usd",
+      "type": "string"
+    },
+    "charge_code": {
+      "$ref": "#/$defs/ChargeCode"
+    },
+    "evidence_event_ids": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Evidence Event Ids",
+      "type": "array"
+    },
+    "facility_id": {
+      "default": "",
+      "title": "Facility Id",
+      "type": "string"
+    }
+  },
+  "required": [
+    "charge_code",
+    "amount_usd"
+  ],
+  "title": "LineItem",
+  "type": "object"
+}

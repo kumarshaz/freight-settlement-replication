@@ -1,0 +1,41 @@
+{
+  "$defs": {
+    "AccountCode": {
+      "description": "Double-entry Transportation Freight Subledger Chart of Accounts.",
+      "enum": [
+        "5100_FREIGHT_EXPENSE",
+        "2110_ACCRUED_FREIGHT_LIABILITY",
+        "2010_ACCOUNTS_PAYABLE",
+        "2120_DISPUTE_HOLD_RESERVE",
+        "5190_PURCHASE_PRICE_VARIANCE"
+      ],
+      "title": "AccountCode",
+      "type": "string"
+    }
+  },
+  "description": "Single Debit or Credit leg within a balanced double-entry subledger posting.",
+  "properties": {
+    "account": {
+      "$ref": "#/$defs/AccountCode"
+    },
+    "amount_usd": {
+      "title": "Amount Usd",
+      "type": "string"
+    },
+    "side": {
+      "enum": [
+        "DEBIT",
+        "CREDIT"
+      ],
+      "title": "Side",
+      "type": "string"
+    }
+  },
+  "required": [
+    "account",
+    "side",
+    "amount_usd"
+  ],
+  "title": "JournalLeg",
+  "type": "object"
+}
