@@ -1,6 +1,6 @@
 # Replication Verification Report (`replication/VERIFICATION_REPORT.md`)
 
-**Verified At (UTC):** `2026-12-20T22:53:16.625289+00:00`
+**Verified At (UTC):** `2026-12-20T23:05:23.909723+00:00`
 
 ## 1. Execution & Gate Status
 
@@ -18,12 +18,12 @@
 | :--- | :---: | :--- |
 | `uv.lock` | `112902` | `f1a185311c28f5b68659667c1b1c7b46608346ea3fabfe21798bc7bb1a80e32d` |
 | `replication/datasets_manifest.toml` | `3041` | `a7b2c0b456a4dfd0186bdc3e480020d077ae06a9109ca6c3029a5edf58d7e9e8` |
-| `replication/results/sweep_summary.json` | `328112` | `0b5217432e306c404031b08074e468bd35946238642a5d932e9e8b58d8c85974` |
-| `replication/results/validation_report.md` | `69344` | `3a501780a5d9302953deaedcb687d6ecc300c558f81e2d87dbc876650a7c7562` |
+| `replication/results/sweep_summary.json` | `328112` | `9e6e8fb063e97f7a3d72ff330ac0122c0606a169b454df4281d95060e5e9ff3f` |
+| `replication/results/validation_report.md` | `69344` | `f905b9db398e573d1b74f5d6971d19183206d8994ceb5fb2f514bd5fcd0c655f` |
 | `replication/results/multiseed_confirmatory.json` | `1119329` | `85e41911007d4404767c85ddaf93456e7e094c18acf8ad93cca2815eea8e24b3` |
 | `replication/results/confirmatory_report.md` | `19765` | `221be2cfb20148f55c1a1e9bcaea3d61ff376ea39dc00715fea23671cb6cdc39` |
-| `artifacts/sweeps/sweep_summary.json` | `328112` | `0b5217432e306c404031b08074e468bd35946238642a5d932e9e8b58d8c85974` |
-| `artifacts/validation_report.md` | `69344` | `3a501780a5d9302953deaedcb687d6ecc300c558f81e2d87dbc876650a7c7562` |
+| `artifacts/sweeps/sweep_summary.json` | `328112` | `9e6e8fb063e97f7a3d72ff330ac0122c0606a169b454df4281d95060e5e9ff3f` |
+| `artifacts/validation_report.md` | `69344` | `f905b9db398e573d1b74f5d6971d19183206d8994ceb5fb2f514bd5fcd0c655f` |
 | `artifacts/sweeps/multiseed_confirmatory.json` | `1119329` | `85e41911007d4404767c85ddaf93456e7e094c18acf8ad93cca2815eea8e24b3` |
 | `artifacts/confirmatory_report.md` | `19765` | `221be2cfb20148f55c1a1e9bcaea3d61ff376ea39dc00715fea23671cb6cdc39` |
 | `paper/manuscript.md` | `52933` | `a26dba01db0a9aa022382c1edffdefa35c0b87c56119d39a423329509877611b` |
