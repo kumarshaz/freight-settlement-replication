@@ -1,6 +1,6 @@
 # Replication Verification Report (`replication/VERIFICATION_REPORT.md`)
 
-**Verified At (UTC):** `2026-12-20T05:07:56.542331+00:00`
+**Verified At (UTC):** `2026-12-20T22:53:16.625289+00:00`
 
 ## 1. Execution & Gate Status
 
@@ -26,7 +26,7 @@
 | `artifacts/validation_report.md` | `69344` | `3a501780a5d9302953deaedcb687d6ecc300c558f81e2d87dbc876650a7c7562` |
 | `artifacts/sweeps/multiseed_confirmatory.json` | `1119329` | `85e41911007d4404767c85ddaf93456e7e094c18acf8ad93cca2815eea8e24b3` |
 | `artifacts/confirmatory_report.md` | `19765` | `221be2cfb20148f55c1a1e9bcaea3d61ff376ea39dc00715fea23671cb6cdc39` |
-| `paper/manuscript.md` | `52865` | `59d0cc1c14c44d28d836dee8bd5fa005e1e2114a5890da3a128f5f083789589e` |
+| `paper/manuscript.md` | `52933` | `a26dba01db0a9aa022382c1edffdefa35c0b87c56119d39a423329509877611b` |
 | `paper/references.bib` | `19696` | `74c0ceed7d16e539a679c93ad9336944c0161946fe470a300c486667d7162a53` |
 
 ## 3. Pinned Open-Data Anchor SHA-256 Digests

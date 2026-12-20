@@ -4,8 +4,8 @@ intent: "Canonical SSRN working paper paired 1:1 with paper/references.bib, unif
 type: "manuscript-draft"
 status: "draft"
 bibliography: "references.bib"
-doi: ""
-zenodo_doi: ""
+doi: "10.5281/zenodo.25465496"
+zenodo_doi: "10.5281/zenodo.25465496"
 ssrn_id: ""
 skills_applied:
   - "manuscript-drafter"
@@ -19,7 +19,7 @@ last_updated: "2026-12-20"
 
 **Author:** Shashi Nath Kumar, Independent Researcher ([ORCID: `0009-0001-2864-4241`](https://orcid.org/0009-0001-2864-4241))  
 **Date:** December 20, 2026  
-**Working Paper & Replication Archive:** Zenodo DOI pending reservation (`10.5281/zenodo.XXXXXXX`) · Separate Replication Bundle (`freight-settlement-replication`, `paper/` + `replication/verify.py`)  
+**Working Paper & Replication Archive:** Zenodo DOI [`10.5281/zenodo.25465496`](https://doi.org/10.5281/zenodo.25465496) · Separate Replication Bundle (`freight-settlement-replication`, `paper/` + `replication/verify.py`)  
 **Keywords:** transportation finance, freight accounts payable, bi-temporal accounting, double-entry subledger, accessorial creep, anytime-valid e-detectors, empirical Bayes, hexagonal architecture, design science research, cyber-physical telemetry  
 **JEL / Computing Classifications:** `C14`, `C88`, `L91`, `M41` · ACM CCS: *Software and its engineering → Software architectures; Information systems → Enterprise information systems; Mathematics of computing → Sequential analysis*  
 **Generative AI Disclosure:** During the preparation of this manuscript, AI engineering and research-assistant tooling was used under direct human supervision for simulation-harness refactoring, statistical verification scripting, figure formatting, and structural copy-editing. Every quantitative table, ledger invariant, SHA-256 provenance digest, and citation key was independently verified against pinned public open-data anchors and deterministic script outputs; I reviewed, verified, and take full responsibility for all content.

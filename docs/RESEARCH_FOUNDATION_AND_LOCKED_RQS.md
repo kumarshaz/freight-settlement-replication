@@ -1,7 +1,7 @@
 # Research Foundation, Mathematical Formulations, & Design-Science Inquiry
 
 **Status:** Locked & Confirmatory-Validated (`270,000` Seeded Gate 5A Calibration Transactions on `seed=42` [`250k` US FTL + `20k` Appendix Cloud GPU FinOps] + `20`-Seed Held-Out Gate 5B Confirmatory & `5`-Seed Misspecification Suite [`seeds 101..120`, `1,200,000` confirmatory FTL shipments], `fcdg-harness` v0.2.0)  
-**Target Disciplines:** Engineering Management (*IEEE TEM*, *Decision Support Systems*) & Software Systems Engineering (*IEEE Software*, *JSS*, *SoftwareX*)
+**Target Stack (Locked):** Archival Journal: *IEEE Transactions on Intelligent Transportation Systems (T-ITS)* · Practitioner Magazine: *IEEE IT Professional* (strict non-overlap synthesis) · Reliance Artifact: *GitHub → Zenodo → IEEE DataPort* (`SyntheticEventStreamPort`, `DomainPackAnchorPort`, & Shiryaev-Roberts `e-detector` benchmark)
 
 ---
 

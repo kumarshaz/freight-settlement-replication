@@ -1,4 +1,6 @@
 cff-version: 1.2.0
+doi: "10.5281/zenodo.25465496"
+url: "https://doi.org/10.5281/zenodo.25465496"
 title: "Replication Package: Bi-Temporal Shadow Settlement and Compliant Accessorial Creep: A Design-Science Architecture for Noisy Freight Accounts Payable"
 message: "If you use this replication package or dataset, please cite it using the metadata below."
 type: dataset
@@ -20,7 +22,8 @@ preferred-citation:
   year: 2026
   institution:
     name: "Independent Researcher"
-  notes: "Zenodo DOI and SSRN Abstract ID pending reservation/submission."
+  notes: "SSRN Abstract ID pending submission (Zenodo DOI stamped)."
+  doi: "10.5281/zenodo.25465496"
 keywords:
   - "transportation finance"
   - "freight accounts payable"

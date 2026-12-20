@@ -92,11 +92,13 @@ Every publication, preprint, industry study, statistical foundation, and federal
 
 ---
 
-## 2. Unified Design Science Publication & Release Strategy
+## 2. Locked Publication Stack & Strict Non-Overlap Contract
 
-Rather than splitting financial outcomes and software architecture into diluted separate papers, the flagship contribution unites both halves into one **Design Science & Transportation Financial Architecture** manuscript (`47:47` verified entries in [`paper/references.bib`](../paper/references.bib)):
+Publication follows the sequential **GitHub → Zenodo → IEEE DataPort → IEEE T-ITS → IEEE IT Professional → External Critique** plan (`47:47` verified entries in [`paper/references.bib`](../paper/references.bib)), enforcing a hard zero-salami-slicing boundary:
 
-| Release Channel | Target Venues | Unified Positioning Angle |
+| Release Channel | Locked Target Venue | Strict Scope & Non-Overlap Boundary |
 | :--- | :--- | :--- |
-| **1. Unified Flagship Archival Manuscript** | ***Decision Support Systems* (Elsevier)** · ***IEEE Transactions on Engineering Management (IEEE TEM)*** · ***Transportation Research Part E*** · ***IEEE Software*** | **Transportation Financial Outcomes × Strong Software Architecture:** Double-entry bi-temporal voucher subledger (`AccrualLedger`), line-level vs. cumulative dollar-conserving idempotency (`Baseline 2c` vs. `Proposed SUT`), sensor-noise Pareto frontier, shipper-vs.-carrier detention attribution (`Plane 2`), `SR e-BH` + Wald/KL sizing law (`270,000` transactions, with FinOps kept strictly as a compact appendix interface check). |
-| **2. Open-Source Framework & Turnkey Replication Bundle** | **GitHub + Zenodo / TechRxiv / arXiv** | Standalone zero-bloat Python 3.12 Hexagonal engine (`fcdg-harness`) + two-directory (`paper/` + `replication/verify.py`) 1-command SHA-256 verification package. |
+| **1. Reliance Artifact** | **GitHub → Zenodo → IEEE DataPort** | Runnable pure-Python 3.12 Hexagonal benchmark (`fcdg-harness`) exposing `SyntheticEventStreamPort`, `DomainPackAnchorPort`, and the Shiryaev-Roberts `e-detector` benchmark (`270k` Gate 5A + `1.2M` Gate 5B held-out shipments, frozen `study_protocol.md`, strict Integrity Gate, `replication/verify.py`). |
+| **2. Archival Journal** | ***IEEE Transactions on Intelligent Transportation Systems (T-ITS)*** | Links the IEEE DataPort / Zenodo DOI. Owns formal mathematical proofs, bi-temporal shadow settlement Pareto frontiers (`RQ1`), Beta-Binomial Empirical Bayes & Shiryaev-Roberts `e-detector` derivations (`RQ2`), statistical/ML baselines (`Baseline 2b/2c`, `Isolation Forest`, calibrated `CUSUM`/`EWMA`), full simulation ablations, and Appendix A FinOps check. |
+| **3. Practitioner Magazine** | ***IEEE IT Professional*** | Executive/architectural synthesis: *Unilateral Conservation Invariants vs. DLT in Freight Settlement*. Owns enterprise architecture decision framing, FinOps governance, why unilateral conservation invariants beat DLT consortiums in brownfield 3PL ecosystems, and Hexagonal Ports & Adapters adoption—**zero duplicated tables or dense derivations** (citing DataPort/preprint for proofs). |
+| **4. External Technical Critique** | **Freight-Audit Vendors, 3PL Leaders, & Supply-Chain Faculty** | Share the open benchmark and *IEEE IT Professional* findings for technical critique and practical adoption. |

@@ -2,7 +2,9 @@
 
 **A Design Science Research Framework Uniting Transportation Financial Outcomes & Hexagonal Software Architecture — Grounded in US Full Truckload (FTL) Freight Open Data**
 
-`freight-settlement` (`fcdg-harness` v0.2.0) is a zero-infrastructure-bloat, 100% deterministic **Python 3.12 Engineering, Simulation, & Empirical Research Workspace** spanning **Engineering Management** and **Software Systems Architecture**.
+`freight-settlement` (`fcdg-harness` v0.2.0) is a zero-infrastructure-bloat, 100% deterministic **Python 3.12 Engineering, Simulation, & Empirical Research Workspace** spanning **Transportation Finance** and **Software Systems Architecture**.
+
+> **Repository Visibility & Three-Repo Export Topology:** `freight-settlement` is the **strictly private canonical source repository** (retained privately with full research history forever). All public artifacts are exported one-way as clean, zero-history snapshots: (1) **`freight-settlement-replication`** (public frozen archival bundle → Zenodo DOI [`10.5281/zenodo.25465496`](https://doi.org/10.5281/zenodo.25465496) → IEEE DataPort → cited by *IEEE T-ITS*) and (2) **`fcdg-validator`** (planned clean public Apache-2.0 repo, wheel, and `< 60s` Docker CLI emitting JSON/Markdown audit reports — zero API keys, zero research clutter — cited by *IEEE IT Professional* and vendor outreach).
 
 It investigates—and provides a reusable **Hexagonal (Ports & Adapters)** reference engine with balanced double-entry hash-chained voucher clearing to solve—two structural failures in B2B contract-to-telemetry transportation settlement:
 1. **Noisy Bi-Temporal Settlement Friction & Rebill Fraud (Plane 1):** Resolving warehouse scan dropouts (`8%` missing `DOCK_OUT`), sensor clock skew (`±12 min` bounded and unbounded Gaussian), continuous `120m` dwell cliffs, un-digitized paper receipts (`1.5%`, cleared via secondary OCR `DISPUTE_CLEARANCE`), `49 CFR § 377.205` supplemental invoices, adversarial `-SUBDUP` split/subset post-short-pay rebills, and post-close out-of-order telematics (`YYYY-MM` fiscal immutability) without consortium blockchains.
@@ -85,6 +87,8 @@ uv run python -m fcdg.cli run-confirmatory --seeds 101-120 --num-shipments 10000
 ---
 
 ## 4. Repository & Documentation Map
+
+> **Locked Publication Stack:** `GitHub → Zenodo → IEEE DataPort` (frozen archival benchmark `freight-settlement-replication` + SR `e-detector` engine) → ***IEEE Transactions on Intelligent Transportation Systems (T-ITS)*** (formal proofs, `RQ1`/`RQ2` Pareto & ablations) → ***IEEE IT Professional*** (non-overlapping executive/architectural synthesis: unilateral conservation invariants vs. DLT in brownfield 3PL ecosystems) + clean public **`fcdg-validator`** repo/Docker CLI (`< 60s`, zero API keys, `audit_report.json`/`.md`, `fcdg audit-demo` + BYOD `fcdg validate`) → external critique with freight-audit vendors, 3PL leaders, and supply-chain faculty.
 
 | Path | Description |
 | :--- | :--- |
